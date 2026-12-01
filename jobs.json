@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-30T15:53:46.051Z",
-  "total_jobs": 20,
+  "last_updated": "2026-12-01T06:17:26.339Z",
+  "total_jobs": 19,
   "jobs": [
     {
       "id": "remotive:2091212",
@@ -267,20 +267,6 @@
       "salary_min": null,
       "salary_max": null,
       "first_seen": "2026-10-24"
-    },
-    {
-      "id": "remotive:2091158",
-      "title": "Software Engineer, AI Coding Tasks",
-      "company": "Askable",
-      "location": "Worldwide",
-      "country": "Remote",
-      "source": "Remotive",
-      "url": "https://remotive.com/remote-jobs/software-development/software-engineer-ai-coding-tasks-2091158",
-      "posted_date": "2026-10-17",
-      "role_type": "Data Scientist",
-      "salary_min": null,
-      "salary_max": null,
-      "first_seen": "2026-10-19"
     }
   ]
 }

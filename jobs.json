@@ -1,7 +1,21 @@
 {
-  "last_updated": "2026-12-04T03:43:02.517Z",
+  "last_updated": "2026-12-04T13:49:29.847Z",
   "total_jobs": 19,
   "jobs": [
+    {
+      "id": "remotive:1749306",
+      "title": "Freelance Copywriter",
+      "company": "Coalition Technologies ",
+      "location": "Worldwide",
+      "country": "Remote",
+      "source": "Remotive",
+      "url": "https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306",
+      "posted_date": "2026-12-02",
+      "role_type": "Data Scientist",
+      "salary_min": null,
+      "salary_max": null,
+      "first_seen": "2026-09-10"
+    },
     {
       "id": "remotive:2091165",
       "title": "Full-Stack Developer",
@@ -211,20 +225,6 @@
       "salary_min": null,
       "salary_max": null,
       "first_seen": "2026-11-06"
-    },
-    {
-      "id": "remotive:1749306",
-      "title": "Freelance Copywriter",
-      "company": "Coalition Technologies ",
-      "location": "Worldwide",
-      "country": "Remote",
-      "source": "Remotive",
-      "url": "https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306",
-      "posted_date": "2026-11-02",
-      "role_type": "Data Scientist",
-      "salary_min": null,
-      "salary_max": null,
-      "first_seen": "2026-09-10"
     },
     {
       "id": "remotive:2091135",

@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-05T20:44:33.225Z",
-  "total_jobs": 19,
+  "last_updated": "2026-12-06T01:58:00.638Z",
+  "total_jobs": 18,
   "jobs": [
     {
       "id": "remotive:1749306",
@@ -253,20 +253,6 @@
       "salary_min": null,
       "salary_max": null,
       "first_seen": "2026-10-28"
-    },
-    {
-      "id": "remotive:2091161",
-      "title": "AI Trainer - Video Annotation",
-      "company": "iMerit Technology",
-      "location": "Worldwide",
-      "country": "Remote",
-      "source": "Remotive",
-      "url": "https://remotive.com/remote-jobs/artificial-intelligence/ai-trainer-video-annotation-2091161",
-      "posted_date": "2026-10-22",
-      "role_type": "Data Scientist",
-      "salary_min": null,
-      "salary_max": null,
-      "first_seen": "2026-10-24"
     }
   ]
 }

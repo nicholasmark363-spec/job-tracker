@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-09T18:11:18.703Z",
-  "total_jobs": 18,
+  "last_updated": "2026-12-10T07:46:03.798Z",
+  "total_jobs": 17,
   "jobs": [
     {
       "id": "remotive:2091045",
@@ -239,20 +239,6 @@
       "salary_min": null,
       "salary_max": null,
       "first_seen": "2026-10-29"
-    },
-    {
-      "id": "remotive:2091134",
-      "title": "Head of Engineering",
-      "company": "Lemon.io",
-      "location": "Worldwide",
-      "country": "Remote",
-      "source": "Remotive",
-      "url": "https://remotive.com/remote-jobs/software-development/head-of-engineering-2091134",
-      "posted_date": "2026-10-26",
-      "role_type": "Data Scientist",
-      "salary_min": null,
-      "salary_max": null,
-      "first_seen": "2026-10-28"
     }
   ]
 }

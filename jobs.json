@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T23:44:38.774Z",
+  "last_updated": "2026-12-13T10:48:40.343Z",
   "total_jobs": 16,
   "jobs": [
     {
@@ -15,6 +15,20 @@
       "salary_min": null,
       "salary_max": null,
       "first_seen": "2026-11-12"
+    },
+    {
+      "id": "remotive:1680495",
+      "title": "Remote Office Assistant",
+      "company": "Coalition Technologies ",
+      "location": "Worldwide",
+      "country": "Remote",
+      "source": "Remotive",
+      "url": "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495",
+      "posted_date": "2026-12-11",
+      "role_type": "Data Scientist",
+      "salary_min": null,
+      "salary_max": null,
+      "first_seen": "2026-09-10"
     },
     {
       "id": "remotive:2086540",
@@ -169,20 +183,6 @@
       "salary_min": null,
       "salary_max": null,
       "first_seen": "2026-11-15"
-    },
-    {
-      "id": "remotive:1680495",
-      "title": "Remote Office Assistant",
-      "company": "Coalition Technologies ",
-      "location": "Worldwide",
-      "country": "Remote",
-      "source": "Remotive",
-      "url": "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495",
-      "posted_date": "2026-11-11",
-      "role_type": "Data Scientist",
-      "salary_min": null,
-      "salary_max": null,
-      "first_seen": "2026-09-10"
     },
     {
       "id": "remotive:2091137",

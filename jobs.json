@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-24T21:44:13.080Z",
-  "total_jobs": 17,
+  "last_updated": "2026-12-25T01:58:47.722Z",
+  "total_jobs": 16,
   "jobs": [
     {
       "id": "remotive:2091138",
@@ -225,20 +225,6 @@
       "salary_min": null,
       "salary_max": null,
       "first_seen": "2026-11-13"
-    },
-    {
-      "id": "remotive:2091136",
-      "title": "Senior React Full-stack Developer",
-      "company": "Lemon.io",
-      "location": "LATAM, Europe, USA, Canada, APAC",
-      "country": "Remote",
-      "source": "Remotive",
-      "url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091136",
-      "posted_date": "2026-11-10",
-      "role_type": "Data Scientist",
-      "salary_min": null,
-      "salary_max": null,
-      "first_seen": "2026-11-12"
     }
   ]
 }

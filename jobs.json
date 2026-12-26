@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-25T21:24:20.613Z",
-  "total_jobs": 16,
+  "last_updated": "2026-12-26T01:26:33.380Z",
+  "total_jobs": 15,
   "jobs": [
     {
       "id": "remotive:2091138",
@@ -211,20 +211,6 @@
       "salary_min": null,
       "salary_max": null,
       "first_seen": "2026-11-15"
-    },
-    {
-      "id": "remotive:2091137",
-      "title": "Senior Data Engineer",
-      "company": "Lemon.io",
-      "location": "LATAM, Europe, USA, Canada, APAC",
-      "country": "Remote",
-      "source": "Remotive",
-      "url": "https://remotive.com/remote-jobs/data/senior-data-engineer-2091137",
-      "posted_date": "2026-11-11",
-      "role_type": "Data Scientist",
-      "salary_min": null,
-      "salary_max": null,
-      "first_seen": "2026-11-13"
     }
   ]
 }

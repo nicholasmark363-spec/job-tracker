@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-27T20:50:55.895Z",
-  "total_jobs": 15,
+  "last_updated": "2026-12-28T00:25:29.860Z",
+  "total_jobs": 14,
   "jobs": [
     {
       "id": "remotive:2091138",
@@ -197,20 +197,6 @@
       "salary_min": null,
       "salary_max": null,
       "first_seen": "2026-11-20"
-    },
-    {
-      "id": "remotive:2091173",
-      "title": "Content Creator - YouTube",
-      "company": "Metics Media",
-      "location": "USA, Canada",
-      "country": "Remote",
-      "source": "Remotive",
-      "url": "https://remotive.com/remote-jobs/marketing/content-creator-youtube-2091173",
-      "posted_date": "2026-11-13",
-      "role_type": "Data Scientist",
-      "salary_min": null,
-      "salary_max": null,
-      "first_seen": "2026-11-15"
     }
   ]
 }
